@@ -13,8 +13,6 @@ coverage/
 .nyc_output/
 
 # Local environment variables (keep example files versioned)
-.env
-.env.*
 !.env.example
 !.env.*.example
 
@@ -30,3 +28,4 @@ Desktop.ini
 *.swp
 *.swo
 *~
+config.bat
